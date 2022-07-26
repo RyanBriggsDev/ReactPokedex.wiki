@@ -1,0 +1,1 @@
+![react pokedex screenshot](https://raw.githubusercontent.com/RyanBriggsDev/ReactPokedex/61123346ad3ce31416d0fdb38043e27fdce6a1c3/src/assets/pokedex.png)
